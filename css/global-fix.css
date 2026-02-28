@@ -1,0 +1,218 @@
+/* ===== ГЛОБАЛЬНЫЕ ИСПРАВЛЕНИЯ ДЛЯ ВСЕХ БРАУЗЕРОВ ===== */
+
+/* Сброс всего */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Основные цвета */
+:root {
+    --primary: #0c8346 !important;
+    --primary-dark: #0a6c3a !important;
+    --secondary: #ff9800 !important;
+    --text-light: #ffffff !important;
+    --text-dark: #1a1a1a !important;
+}
+
+/* Фоны секций */
+.features,
+.services,
+.process,
+.reviews,
+.cta-section {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Карточки услуг */
+.service-widget {
+    background: #FFF9C4 !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+}
+
+.service-widget__header {
+    background: linear-gradient(135deg, #0c8346, #0a6c3a) !important;
+}
+
+.service-widget__body {
+    background: #FFF9C4 !important;
+}
+
+.service-widget__footer {
+    background: #FFF9C4 !important;
+}
+
+.service-widget__features li {
+    color: #000000 !important;
+}
+
+/* Карточки в организациях */
+.org-feature-card {
+    background: #ffffff !important;
+    border: 1px solid #e0e0e0 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05) !important;
+}
+
+.org-feature-card h3 {
+    color: #0c8346 !important;
+}
+
+.org-feature-card ul li {
+    color: #000000 !important;
+    border-bottom: 1px dashed #e0e0e0 !important;
+}
+
+.org-feature-card .btn--primary {
+    background: #0c8346 !important;
+    color: #ffffff !important;
+}
+
+.org-feature-card .btn--secondary {
+    background: #ff9800 !important;
+    color: #000000 !important;
+}
+
+/* Виджеты в организациях */
+.org-widget {
+    background: #FFF9C4 !important;
+}
+
+.org-widget-body li {
+    color: #000000 !important;
+}
+
+.org-widget-body li:before {
+    color: #0c8346 !important;
+}
+
+/* Документы */
+.org-doc-item {
+    background: #ffffff !important;
+    border: 1px solid #e0e0e0 !important;
+}
+
+.org-doc-item span {
+    color: #000000 !important;
+}
+
+.org-doc-item i {
+    color: #0c8346 !important;
+}
+
+/* Отзывы */
+.review-card {
+    background: #ffffff !important;
+}
+
+.review-card__author {
+    color: #000000 !important;
+}
+
+.review-card__date {
+    color: #666 !important;
+}
+
+.review-rating i {
+    color: #ff9800 !important;
+}
+
+.review-service {
+    background: #f5f5f5 !important;
+    color: #333 !important;
+}
+
+/* Футер */
+.footer {
+    background: linear-gradient(135deg, #0a0a0a 0%, #121212 100%) !important;
+}
+
+.footer,
+.footer * {
+    color: #ffffff !important;
+}
+
+.footer a {
+    color: #ffffff !important;
+}
+
+.footer a:hover {
+    color: #ff9800 !important;
+}
+
+/* Модальные окна */
+.modal__content {
+    background: #ffffff !important;
+}
+
+.modal__title {
+    color: #0c8346 !important;
+}
+
+.modal__content .btn--primary {
+    background: #0c8346 !important;
+    color: #ffffff !important;
+}
+
+/* Чекбокс в модальном окне */
+.modal__content [style*="background-color: #0c8346"] {
+    background-color: #0c8346 !important;
+}
+
+.modal__content [style*="color: #ffffff"] {
+    color: #ffffff !important;
+}
+
+.modal__content a[style*="color: #ff9800"] {
+    color: #ff9800 !important;
+    text-decoration: underline !important;
+}
+
+/* Калькулятор */
+.calculator-page {
+    background: #1a1a1a !important;
+}
+
+.calculator-page .calculator * {
+    color: #ffffff !important;
+}
+
+.calculator-page .calculator select,
+.calculator-page .calculator input {
+    color: #000000 !important;
+    background: #ffffff !important;
+}
+
+.calculator-page .btn--primary {
+    background: #ff9800 !important;
+    color: #000000 !important;
+}
+
+/* Статистика */
+.stat-number {
+    color: #ff9800 !important;
+}
+
+.stat-percent,
+.stat-slash {
+    color: inherit !important;
+}
+
+/* Кнопки */
+.btn--primary {
+    background: #0c8346 !important;
+    color: #ffffff !important;
+}
+
+.btn--secondary {
+    background: #ff9800 !important;
+    color: #000000 !important;
+}
+
+.btn--accent {
+    background: #2196f3 !important;
+    color: #ffffff !important;
+}
